@@ -1,4 +1,4 @@
-# GS5-Control-Linux
+# GS5-Control-Linux 1.0
 
 Creative Sound Blaster GS5 controller for Linux.
 
